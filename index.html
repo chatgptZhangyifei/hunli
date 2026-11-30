@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:,">
+<title>张逸飞❤️王雅格的婚礼邀请</title>
+<style>
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    background: #ece9e6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    overflow: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  .phone-frame {
+    display: block;
+    width: 375px;
+    height: min(812px, calc(100vh - 40px));
+    border: 0;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28), 0 2px 8px rgba(0, 0, 0, 0.12);
+  }
+  @media (max-height: 500px) {
+    .phone-frame { height: 100vh; border-radius: 0; }
+  }
+</style>
+</head>
+<body>
+<script>
+(function () {
+  var ua = navigator.userAgent || '';
+  var isMobile = /Android|iPhone|iPad|iPod|Mobile|HarmonyOS/i.test(ua);
+  var isNarrow = !!(window.matchMedia && window.matchMedia('(max-width: 599px)').matches);
+  if (isMobile || isNarrow) {
+    location.replace('./app.html#/A1602d1e4d133');
+    return;
+  }
+  var frame = document.createElement('iframe');
+  frame.className = 'phone-frame';
+  frame.src = './app.html#/A1602d1e4d133';
+  frame.setAttribute('allow', 'autoplay; fullscreen');
+  frame.title = '婚礼邀请函';
+  document.body.appendChild(frame);
+})();
+</script>
+</body>
+</html>
